@@ -1,6 +1,7 @@
 # 양윤호
 
 팀 프로젝트에서 백엔드, AI 서빙, 실시간 비전 모듈을 맡아 왔습니다.
+지금은 이력서와 채용 공고를 맞춰 보는 서비스 반딧불이를 혼자 만들어 운영하고 있습니다.
 
 음성 키오스크의 결제 API, 서버 코드 없이 SQL만으로 짠 게임 백엔드,
 얼굴 위에 화장 가이드를 그리는 실시간 모듈까지 — 맡은 부분이 실제로 돌아가는 데까지 끌고 가는 걸 중요하게 생각합니다.
@@ -8,6 +9,22 @@
 <br>
 
 ## 프로젝트
+
+### 반딧불이 — 이력서와 채용 공고를 맞춰 보는 웹 서비스
+
+> 2026.11 – 운영 중 · 개인 프로젝트 · [서비스](https://bandibuli.vercel.app) · [저장소](https://github.com/ywryyh/bandibuli-app)
+
+공고 주소와 이력서 PDF를 넣으면 필수 요건마다 맞는지 판정하고 이력서를 고칠 방향을 제안합니다.
+
+**기획·개발·배포 전체** · Claude Code 활용
+
+- AI가 이력서에 없는 일을 덧붙이는 문제 → 원문은 코드가 가져오고 새 말이 절반을 넘는 제안은 제외. 시험에서 제안 9개 중 8개가 걸림
+- 배포 뒤 약 190초를 기다린 끝에 실패하던 분석 → 조건 6가지로 원인을 찾아 AI 업체 순서와 답 형식을 고정 → 같은 공고가 40초에 완료
+- PDF는 브라우저에서 읽고 연락처와 생년월일을 지운 글만 전송. 서버에는 저장하지 않음
+
+`TypeScript` `Node.js` `Vercel` `Gemma 4 26B` `Redis` `zod`
+
+<br>
 
 ### nudy — 화장 코치 모바일 웹 · 파이널 프로젝트
 
@@ -31,7 +48,7 @@
 
 ### VINUS — 시각장애인을 위한 음성 주문 키오스크
 
-> 2026.06 – 2026.07 · [백엔드](https://github.com/ywryyh/VINUS_backend) · [AI 서버](https://github.com/ywryyh/VINUS_ai) · [프론트엔드](https://github.com/ywryyh/VINUS_frontend) · [원본](https://github.com/vinus-final-project)
+> 2026.06 – 2026.08 · [백엔드](https://github.com/ywryyh/VINUS_backend) · [AI 서버](https://github.com/ywryyh/VINUS_ai) · [프론트엔드](https://github.com/ywryyh/VINUS_frontend) · [원본](https://github.com/vinus-final-project)
 
 화면을 보기 어려운 사용자가 말로 카페 메뉴를 주문하고 결제까지 하는 키오스크입니다. 음성은 Whisper로 받아쓰고, 규칙으로 해석되는 발화는 즉시 처리하며, 해석되지 않는 자유 발화는 LLM에 넘깁니다.
 

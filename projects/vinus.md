@@ -1,6 +1,6 @@
 # VINUS — 시각장애인을 위한 음성 주문 키오스크
 
-> 2026.06 – 2026.07 · 5인 팀 · IBM x RedHat AX Academy 파이널 프로젝트 · **배포 총괄 · LLM · 백엔드**
+> 2026.06 – 2026.08 · 5인 팀 · IBM x RedHat AX Academy 파이널 프로젝트 · **배포 총괄 · LLM · 백엔드**
 > [백엔드](https://github.com/vinus-final-project/VINUS_backend) · [AI 서버](https://github.com/vinus-final-project/VINUS_ai) · [프론트엔드](https://github.com/vinus-final-project/VINUS_frontend)
 
 화면을 보기 어려운 사용자가 말로 카페 메뉴를 주문하고 결제까지 하는 키오스크입니다. 음성은 Whisper로 받아씁니다. 규칙으로 해석되는 발화는 백엔드가 바로 처리하고, 해석되지 않는 자유 발화와 추천 요청은 LLM 서버로 넘깁니다.
